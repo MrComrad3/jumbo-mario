@@ -1,0 +1,14 @@
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #111;
+  height: 100%;
+  font-family: system-ui, Arial, sans-serif;
+}
+
+#gameCanvas {
+  display: block;
+  margin: 24px auto;
+  border: 4px solid #fff;
+  background: linear-gradient(#78c7ff, #d8f4ff);
+}
